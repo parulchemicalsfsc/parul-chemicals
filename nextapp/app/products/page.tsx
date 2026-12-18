@@ -80,6 +80,11 @@ function ProductDetailCard({ product, index, onOpen }: { product: Product; index
 
             <div className="flex gap-3 flex-wrap">
               <button
+                type="button"
+                onClick={(e) => {
+                  e.stopPropagation()
+                  onOpen(product)
+                }}
                 className="btn-navy px-6 py-3 rounded-xl text-sm font-bold flex items-center gap-2"
               >
                 View Technical Specs & Q&A

@@ -25,7 +25,7 @@ export default function DistributorCTA() {
               🤝 Partner With Us
             </span>
             <h2 className="font-display text-3xl sm:text-5xl lg:text-6xl font-black text-[#0F1C33] mb-4 sm:mb-6 leading-[1.1] tracking-tight">
-              Scale Your Growth<br />
+              Scale Your Growth{' '}<br />
               <span className="text-[#4DA8DA]">with Bulk Orders</span>
             </h2>
             <p className="text-[#4A5568] text-base sm:text-lg font-medium max-w-xl mb-6 sm:mb-8 leading-relaxed">

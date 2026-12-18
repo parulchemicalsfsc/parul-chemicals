@@ -103,9 +103,9 @@ export default function HeroSlider() {
               transition={{ delay: 0.6, duration: 0.9 }}
               className="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-4 tracking-tight"
             >
-              Welcome to<br />
-              <span style={{ color: '#4DA8DA' }}>Parul Chemicals,</span><br />
-              <span className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl opacity-90">Precision Chemistry,</span>
+              Welcome to{' '}<br />
+              <span style={{ color: '#4DA8DA' }}>Parul Chemicals</span> —{' '}<br />
+              <span className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl opacity-90">Precision Chemistry</span>
             </motion.h1>
 
             <motion.p
