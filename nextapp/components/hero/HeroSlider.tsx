@@ -8,7 +8,7 @@ import 'swiper/css/pagination'
 
 const SLIDES = [
   { bg: '/hero/background1.webp', tag: 'ISO 9001 Certified Manufacturing' },
-  { bg: '/hero/background2.webp', tag: 'GMP & HACCP Certified Facility' },
+  { bg: '/hero/background2.webp', tag: 'HACCP Certified Facility' },
   { bg: '/hero/background3.webp', tag: 'Food-Safe Chemical Production' },
   { bg: '/hero/background4.webp', tag: 'Trusted by 500+ Global Clients' },
 ]
@@ -147,7 +147,7 @@ export default function HeroSlider() {
               className="grid grid-cols-2 sm:flex sm:gap-8 gap-y-6 mt-10 pt-6"
               style={{ borderTop: '1px solid rgba(255,255,255,0.12)' }}
             >
-              {[['15+','Years'], ['500+','Clients'], ['9+','Certifications'], ['8+','Countries']].map(([v, l]) => (
+              {[['15+','Years'], ['500+','Clients'], ['Global','Quality & Compliance'], ['8+','Countries']].map(([v, l]) => (
                 <div key={l} className="text-center sm:text-left">
                   <div className="text-xl sm:text-2xl font-black text-white tracking-tight">{v}</div>
                   <div className="text-[10px] sm:text-xs text-white/40 font-medium mt-1">{l}</div>

@@ -13,7 +13,7 @@ const FAQS = [
   },
   {
     q: "Which international quality certifications do you hold?",
-    a: "Parul Chemicals is ISO 9001:2015, ISO 22000:2018 (Food Safety), ISO 45001:2018 (OH&S), and ISO 9235 certified. We also hold GMP, HACCP, and Kosher certifications for our key products."
+    a: "Parul Chemicals is ISO 9001:2015 and ISO 45001:2018 (OH&S) certified. We also hold HACCP and Kosher certifications for our key products."
   },
   {
     q: "Do you offer export services outside of India?",
