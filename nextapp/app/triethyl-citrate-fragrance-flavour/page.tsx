@@ -220,18 +220,18 @@ const REGULATORY_DOSSIER: RegulatoryCategory[] = [
         btnText: 'View Sample COA',
       },
       {
-        title: 'ISO 9001:2015, ISO 22000:2018, ISO 45001:2018',
-        classification: 'Management & Food Safety Standards',
+        title: 'ISO 9001:2015, ISO 45001:2018',
+        classification: 'Quality & OH&S Management Standards',
         type: 'certificate',
         href: '/certifications',
         btnText: 'View Certificates',
       },
       {
-        title: 'GMP & HACCP Certificates',
-        classification: 'Manufacturing hygiene & hazard controls',
+        title: 'HACCP Certificate',
+        classification: 'Hazard analysis & critical control points',
         type: 'certificate',
         href: '/certifications',
-        btnText: 'View Certificates',
+        btnText: 'View Certificate',
       },
       {
         title: 'Star-K Kosher Certificate',
@@ -549,14 +549,6 @@ export default function TECFragranceFlavourPage() {
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/15 text-white font-medium shadow-sm hover:border-white/30 transition-colors">
               <span className="w-2 h-2 rounded-full bg-[#00E5BE] shadow-[0_0_8px_#00E5BE] shrink-0" />
               <span>ISO 9001:2015</span>
-            </div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/15 text-white font-medium shadow-sm hover:border-white/30 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-[#00E5BE] shadow-[0_0_8px_#00E5BE] shrink-0" />
-              <span>ISO 22000:2018</span>
-            </div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/15 text-white font-medium shadow-sm hover:border-white/30 transition-colors">
-              <span className="w-2 h-2 rounded-full bg-[#00E5BE] shadow-[0_0_8px_#00E5BE] shrink-0" />
-              <span>GMP Compliant</span>
             </div>
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/[0.06] border border-white/15 text-white font-medium shadow-sm hover:border-white/30 transition-colors">
               <span className="w-2 h-2 rounded-full bg-[#00E5BE] shadow-[0_0_8px_#00E5BE] shrink-0" />

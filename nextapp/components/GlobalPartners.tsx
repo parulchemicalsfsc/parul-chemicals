@@ -1,16 +1,10 @@
 'use client'
 import { motion } from 'framer-motion'
 
-const PARTNERS = [
-  { name: 'PharmaTech Solutions', logo: '/COMPANY LOGO/pharmatech.webp', color: '#0ea5e9' },
-  { name: 'Global Logistics Corp', logo: '/COMPANY LOGO/globallogistic.webp', color: '#6366f1' },
-  { name: 'Industrial Biotics', logo: '/COMPANY LOGO/industrialbiotics.webp', color: '#10b981' },
-  { name: 'Apex Agrochemicals', logo: '/COMPANY LOGO/apexagrochemicals.webp', color: '#f59e0b' },
-  { name: 'PureFlow Labs', logo: '/COMPANY LOGO/pureflowlabs.webp', color: '#8b5cf6' },
-  { name: 'Summit Healthcare', logo: '/COMPANY LOGO/summithealthcare.webp', color: '#06b6d4' },
-]
+const PARTNERS: { name: string; logo: string; color: string }[] = []
 
 export default function GlobalPartners() {
+  if (PARTNERS.length === 0) return null
   return (
     <section className="py-24 bg-white relative overflow-hidden" id="partners">
       {/* Premium Background: Dot Grid & Decorative Circle */}

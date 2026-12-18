@@ -13,7 +13,7 @@ const FEATURES = [
   {
     video: '/videos/Quality_and_Compliance.mp4',
     title: 'Quality Assurance',
-    desc: 'ISO 9001:2015, GMP & HACCP certified operations — compliance with global quality standards is non-negotiable.',
+    desc: 'ISO 9001:2015 & HACCP certified operations — compliance with global quality standards is non-negotiable.',
     color: '#4ADE80', 
   },
   {
@@ -24,8 +24,8 @@ const FEATURES = [
   },
   {
     video: '/videos/global reach.mp4',
-    title: '9+ Certifications',
-    desc: 'Kosher, Halal, ISO 22000, ISO 45001, ISO 9235 — our certifications open doors to regulated industries worldwide.',
+    title: 'Quality & Compliance Standards',
+    desc: 'Kosher, Halal, ISO 45001 — our certifications open doors to regulated industries worldwide.',
     color: '#FBBF24', 
   },
 ]
@@ -36,24 +36,9 @@ const CERT_ICONS: Record<string, JSX.Element> = {
       <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
     </svg>
   ),
-  'ISO 22000:2018': (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-      <path d="M3 2l1.5 1.5M12 2v3M21 2l-1.5 1.5M7 7a5 5 0 0010 0M5 21h14M12 12v9"/>
-    </svg>
-  ),
   'ISO 45001:2018': (
     <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
       <path d="M22 12h-4l-3 9L9 3l-3 9H2"/>
-    </svg>
-  ),
-  'ISO 9235:2013': (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-    </svg>
-  ),
-  'GMP': (
-    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8">
-      <rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-4 0v2M8 7V5a2 2 0 014 0"/>
     </svg>
   ),
   'HACCP': (
@@ -237,7 +222,7 @@ export default function CertificationsPreview() {
           <div className="flex flex-col gap-3 sm:gap-4">
             {/* First Row: 5 Certifications */}
             <div className="flex flex-wrap justify-center gap-2 sm:gap-4">
-              {['ISO 9001:2015','ISO 22000:2018','ISO 45001:2018','ISO 9235:2013','GMP'].map((name, i) => (
+              {['ISO 9001:2015','ISO 45001:2018'].map((name, i) => (
                 <motion.div
                   key={name}
                   initial={{ opacity: 0, scale: 0.85 }}

@@ -160,14 +160,11 @@ export const PRODUCTS = [
 
 export const CERTIFICATIONS = [
   { id: 'ecocert',    name: 'Ecocert',           desc: 'Organic & Natural Certification',              image: '/certificates/ecocert.png', pdf: '/certificates/Ecocert 2026 (1).pdf' },
-  { id: 'iso9235',    name: 'ISO 9235:2013',      desc: 'Aromatic Natural Raw Materials',               image: '/certificates/iso92352013.webp' },
   { id: 'iso9001',    name: 'ISO 9001:2015',     desc: 'Quality Management System',                    image: '/certificates/iso90012015.webp' },
   { id: 'iso14001',   name: 'ISO 14001:2015',    desc: 'Environmental Management System',              image: '/certificates/iso140012015.webp' },
-  { id: 'iso22000',   name: 'ISO 22000:2018',    desc: 'Food Safety Management System',                image: '/certificates/iso220002018.webp' },
   { id: 'iso45001',   name: 'ISO 45001:2018',    desc: 'Occupational Health & Safety Management',      image: '/certificates/iso450012018.webp' },
   { id: 'iso50001',   name: 'ISO 50001:2018',    desc: 'Energy Management Systems',                    image: '/certificates/iso500012018.webp' },
   { id: 'iso27001',   name: 'ISO 27001:2022',    desc: 'Information Security Management System',        image: '/certificates/iso270012022.webp' },
-  { id: 'gmp',        name: 'GMP',               desc: 'Good Manufacturing Practice',                  image: '/certificates/gmp.webp' },
   { id: 'haccp',      name: 'HACCP',             desc: 'Hazard Analysis Critical Control Points',      image: '/certificates/haccp.webp' },
   { id: 'kosher1',    name: 'Kosher (TEC)',       desc: 'Triethyl Citrate — Kosher Certified',          image: '/certificates/kosher1.webp' },
   { id: 'kosher2',    name: 'Star-K Kosher (TEC)', desc: 'Triethyl Citrate — Star-K Kosher Certified',   image: '/certificates/kosher2.webp' },
@@ -217,12 +214,7 @@ export const TIMELINE = [
   { 
     year: '2018', 
     title: 'Compliance Milestones', 
-    desc: 'Achieved HACCP and GMP compliance. These rigorous standards enabled Parul Chemicals to become a certified supplier for sensitive pharmaceutical and food-grade applications.' 
-  },
-  { 
-    year: '2020', 
-    title: 'Food Safety Leadership', 
-    desc: 'Granted the ISO 22000:2018 Food Safety Management certification. This achievement solidified our trust with global food leaders using our products in sensitive flavor and bakery applications.' 
+    desc: 'Achieved HACCP compliance. This rigorous standard enabled Parul Chemicals to become a certified supplier for sensitive pharmaceutical and food-grade applications.' 
   },
   { 
     year: '2022', 
@@ -244,7 +236,7 @@ export const TIMELINE = [
 export const STATS = [
   { val: '15+', label: 'Years of Excellence' },
   { val: '500+', label: 'Clients Served' },
-  { val: '13+', label: 'International Certifications' },
+  { val: 'Global', label: 'Quality & Compliance Standards' },
   { val: '8+', label: 'Export Countries' },
 ]
 
@@ -302,38 +294,15 @@ export const FS_CALCIVAL_DATA = {
   ]
 }
 
-export const REVIEWS = [
-  {
-    id: 1,
-    name: "Sophie Lefebvre",
-    role: "Operations Manager",
-    company: "EuroChem Distribution",
-    location: "Lyon, France",
-    text: "Parul Chemicals is a dependable pillar in our luxury fragrance supply chain. Their DEP purity levels are consistently superior for the EU market.",
-    stars: 5,
-    avatar: "SL",
-    image: "/images/reviews/sophie.webp"
-  },
-  {
-    id: 2,
-    name: "Hans Müller",
-    role: "Quality Assurance",
-    company: "Rheinland Pharma",
-    location: "Mannheim, Germany",
-    text: "For our strict European pharmaceutical standards, Parul's DEP has passed every lab test with flying colors. A reliable global manufacturer.",
-    stars: 5,
-    avatar: "HM",
-    image: "/images/reviews/hans.webp"
-  },
-  {
-    id: 3,
-    name: "Marco Rossi",
-    role: "Purchasing Director",
-    company: "Milan Flavors",
-    location: "Milan, Italy",
-    text: "The Triethyl Citrate from Parul Chemicals is of exceptional quality. It has become a key stabilizer in our high-end food-grade formulations.",
-    stars: 5,
-    avatar: "MR",
-    image: "/images/reviews/marco.webp"
-  }
-]
+export const REVIEWS: {
+  id?: number
+  name: string
+  role: string
+  company: string
+  location: string
+  text: string
+  stars: number
+  avatar?: string
+  image?: string
+  approved?: boolean
+}[] = []
