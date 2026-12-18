@@ -82,6 +82,11 @@ function ProductCard({ product, index, onOpen }: { product: Product; index: numb
 
           <div className="flex gap-3">
             <button
+              type="button"
+              onClick={(e) => {
+                e.stopPropagation()
+                onOpen(product)
+              }}
               className="flex-1 py-2.5 rounded-xl text-sm font-bold text-center transition-all duration-300"
               style={{
                 background: `linear-gradient(135deg, ${product.color}, ${product.color}DD)`,
@@ -131,7 +136,7 @@ export default function ProductsSection() {
         >
           <p className="section-tag mb-3">OUR PRODUCTS</p>
           <h2 className="font-display text-4xl md:text-5xl font-bold text-[#0F1C33] mb-4">
-            Precision-Engineered<br />
+            Precision-Engineered{' '}<br />
             <span style={{ background: 'linear-gradient(135deg, #4DA8DA, #0EA5A0)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Chemical Solutions</span>
           </h2>
           <p className="text-[#4A5568] text-lg max-w-xl mx-auto">
